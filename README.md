@@ -16,5 +16,5 @@
 
 الموقع تعليمي، وليس سجلّ أنساب رسميًا أو بديلًا عن فحص بيطري.
 
-## اعتماد الصورة المرجعية للواجهة
-اللوحة الرئيسية معالجة فنية بالأقلام الملوّنة مبنية على صورة [Chestnut Arabian mare head](https://commons.wikimedia.org/wiki/File:Chestnut_Arabian_mare_head.jpg)، تصوير Joanna Pędzich-Opioła، بترخيص [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). تغيّر الأسلوب والخلفية والتأطير، ولا توحي اللوحة برعاية المصوّرة للمشروع.
+## اعتماد صورة الفرس في لوحة إصدار سابق
+ملف اللوحة بالأقلام الملوّنة في إصدار سابق معالجة فنية بالأقلام الملوّنة مبنية على صورة [Chestnut Arabian mare head](https://commons.wikimedia.org/wiki/File:Chestnut_Arabian_mare_head.jpg)، تصوير Joanna Pędzich-Opioła، بترخيص [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). تغيّر الأسلوب والخلفية والتأطير، ولا توحي اللوحة برعاية المصوّرة للمشروع.
