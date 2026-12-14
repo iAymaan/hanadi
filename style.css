@@ -23,3 +23,22 @@ dialog{padding:.85rem;background:var(--paper);color:var(--ink);width:min(48rem,c
 :root{--paper:#f9f2e6;--ink:#302419;--muted:#6c5340;--line:#d1b896;--saddle:#795133;--pine:#4e3628;--sand:#ead6b9;--cream:#fff4df}
 .top{border-bottom-color:#e9d7bb}.foot,.field-note{background:#4e3628}.hero-veil{background:linear-gradient(270deg,#342318ed 0%,#422c20ad 28%,#50352730 50%,transparent 73%)}.hero .tag{color:#ebc18c}.hero h1{font-size:clamp(3.05rem,7.4vw,6.2rem)}.hero-frame img{object-position:34% 43%}.history-feature{border-inline-start:3px solid #9a724d;background:#f0e3ce;padding:.95rem 1.1rem;margin:1.35rem 0 0}.history-feature .tag{margin:0}.image-credit{font-size:.77rem;color:var(--muted);margin-block:1rem 0;line-height:1.7}.image-credit a{text-underline-offset:.2em}.reader .takeaway{padding-inline-start:.8rem;border-inline-start:3px solid #9a724d}.hero .lead{max-width:25rem}
 @media(max-width:700px){.hero-veil{background:linear-gradient(0deg,#392b22 0%,transparent 24%)}.hero-frame img{object-position:33% 41%}.hero h1{font-size:clamp(2.75rem,10vw,4.25rem)}}
+
+/* Full original artwork at its native ratio; never crop away either horse. */
+.hero{min-height:0;grid-template-areas:"cover";grid-template-columns:minmax(0,1fr)}
+.hero-frame{grid-area:cover;position:relative;inset:auto;height:auto;width:100%;align-self:center}
+.hero-frame img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;object-position:center}
+.hero-inner{grid-area:cover;align-self:center}
+@media(max-width:700px){
+  .hero{display:block;background:var(--paper);color:var(--ink)}
+  .hero-veil,.hero-index{display:none}
+  .hero-frame{height:auto}
+  .hero-frame img{width:100%;height:auto;object-fit:contain;object-position:center}
+  .hero-inner{padding-block:1.1rem 1.85rem}
+  .hero .tag{color:#795133}
+  .hero h1{color:#302419;text-shadow:none;line-height:1.14}
+  .hero .lead{color:#523b2b}
+  .hero .cta{background:#593a29;border-color:#593a29;color:#fff4df}
+  .hero .cta:hover{background:#704a32;border-color:#704a32;color:#fff4df}
+  #contents{padding-top:1.35rem}
+}
