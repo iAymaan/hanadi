@@ -42,3 +42,9 @@ dialog{padding:.85rem;background:var(--paper);color:var(--ink);width:min(48rem,c
   .hero .cta:hover{background:#704a32;border-color:#704a32;color:#fff4df}
   #contents{padding-top:1.35rem}
 }
+
+.index-group-name{font-size:1.14rem;color:var(--saddle);margin:1.35rem 0 .52rem;padding-inline-start:.65rem;border-inline-start:2px solid #b38c61}
+.index-group-name:first-child{margin-top:.35rem}
+.artifact{max-width:41rem;width:100%;margin-block:1.05rem .9rem}
+.artifact img{width:100%;height:auto}
+.artifact figcaption{display:block;line-height:1.7}
