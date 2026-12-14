@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="رسمٌ خطّي لتفاصيل رأس الفرس العربية">
+<defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#976844" stroke-opacity=".14"/></pattern></defs>
+<rect width="800" height="560" fill="#e9d5b8"/><rect x="40" y="36" width="720" height="488" fill="url(#grid)" stroke="#976844" stroke-opacity=".4"/>
+<circle cx="398" cy="281" r="172" fill="none" stroke="#a77348" stroke-opacity=".4" stroke-dasharray="3 7"/>
+<g fill="none" stroke="#523b2b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M189 443c57-29 86-69 102-123 13-44 15-87 42-125l9-61 42 38 37-35-6 60c25 20 31 49 67 73 29 20 73 33 93 61 13 17 6 34-13 43-25 12-58 7-82-9-21-13-40-33-68-25-32 9-32 51-59 80-27 30-63 42-104 47"/>
+<path d="M333 196c-21 13-43 43-63 73-17 25-40 46-68 61 15-24 22-49 25-78 4-38 20-73 48-95 19-15 45-25 67-23m6 78c-35 24-56 66-72 105m154-74c9 1 17 5 23 11m-13-7c-3 7 0 12 6 13 5 1 9-3 9-7m81 77c10-3 18-1 23 5"/>
+</g><g fill="#a77348"><circle cx="342" cy="134" r="5"/><circle cx="445" cy="250" r="4"/><circle cx="555" cy="331" r="4"/></g>
+<path d="M140 465H660M140 474H660" stroke="#976844" stroke-opacity=".35"/>
+</svg>
